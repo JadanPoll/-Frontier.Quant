@@ -6,6 +6,7 @@ Initial survey, 2026-12-04. Empty repository; provisional scope: reproducible qu
 
 | Source | What to investigate |
 |---|---|
+| [Jane Street open-source repositories](https://github.com/janestreet) | Research the engineering infrastructure behind quantitative trading: OCaml tooling, performance engineering, programming abstractions and public research artifacts; distinguish released software from proprietary trading systems. |
 | [ABIDES](https://github.com/abides-sim/abides) | Agent-based market and exchange simulation. |
 | [LEAN](https://github.com/QuantConnect/Lean) | Backtesting and strategy execution engine. |
 | [vectorbt](https://github.com/polakowo/vectorbt) | Vectorized strategy evaluation. |
